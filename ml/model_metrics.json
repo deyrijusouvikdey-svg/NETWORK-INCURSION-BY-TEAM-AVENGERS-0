@@ -1,0 +1,193 @@
+{
+  "model_name": "Random Forest Classifier",
+  "trained_at": "2026-08-27T11:35:34.904662",
+  "total_samples": 12000,
+  "test_samples": 2400,
+  "accuracy": 1.0,
+  "precision_weighted": 1.0,
+  "recall_weighted": 1.0,
+  "f1_weighted": 1.0,
+  "classes": [
+    "Normal Traffic",
+    "Port Scan",
+    "DoS / DDoS Flood",
+    "Brute Force Attempt",
+    "Botnet / C2 Beaconing",
+    "Protocol Anomaly"
+  ],
+  "classification_report": {
+    "Botnet / C2 Beaconing": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 400.0
+    },
+    "Brute Force Attempt": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 400.0
+    },
+    "DoS / DDoS Flood": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 400.0
+    },
+    "Normal Traffic": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 400.0
+    },
+    "Port Scan": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 400.0
+    },
+    "Protocol Anomaly": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 400.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2400.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 2400.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      400,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      400,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      400,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      400,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      400,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      400
+    ]
+  ],
+  "feature_importances": [
+    {
+      "feature": "total_fwd_bytes",
+      "importance": 0.11875628028671177
+    },
+    {
+      "feature": "avg_packet_size",
+      "importance": 0.11265742491686762
+    },
+    {
+      "feature": "total_fwd_packets",
+      "importance": 0.10981145334813744
+    },
+    {
+      "feature": "connection_state_rate",
+      "importance": 0.1071669105376649
+    },
+    {
+      "feature": "fin_flag_count",
+      "importance": 0.10688007572521914
+    },
+    {
+      "feature": "total_bwd_bytes",
+      "importance": 0.08253131191315945
+    },
+    {
+      "feature": "src_port",
+      "importance": 0.08212590001907363
+    },
+    {
+      "feature": "byte_rate_per_sec",
+      "importance": 0.07494775125650323
+    },
+    {
+      "feature": "total_bwd_packets",
+      "importance": 0.05507211636985999
+    },
+    {
+      "feature": "rst_flag_count",
+      "importance": 0.03791048985255318
+    },
+    {
+      "feature": "packet_rate_per_sec",
+      "importance": 0.03573523661631648
+    },
+    {
+      "feature": "flow_duration_ms",
+      "importance": 0.035552560251546066
+    },
+    {
+      "feature": "syn_flag_count",
+      "importance": 0.03139036572539021
+    },
+    {
+      "feature": "ack_flag_count",
+      "importance": 0.0057835560186455665
+    },
+    {
+      "feature": "dst_port",
+      "importance": 0.003538664734958096
+    },
+    {
+      "feature": "proto_udp",
+      "importance": 0.00013788901612765502
+    },
+    {
+      "feature": "proto_icmp",
+      "importance": 2.013411265624521e-06
+    },
+    {
+      "feature": "proto_tcp",
+      "importance": 0.0
+    }
+  ]
+}
